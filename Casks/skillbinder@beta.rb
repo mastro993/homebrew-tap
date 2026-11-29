@@ -1,6 +1,6 @@
 cask "skillbinder@beta" do
-  version "0.2.1-beta.13"
-  sha256 "e4d0fa0e2ba478f73d3991d1551f40f87524061c80b63108d7db309fe911d924"
+  version "0.2.1-beta.14"
+  sha256 "25fe0631fe0b41d67b51c94bab37c81c31a5feb1cc5f84cb73ac2ee658daf803"
 
   url "https://github.com/mastro993/SkillBinder/releases/download/v#{version}/skillbinder-#{version}-universal-apple-darwin.dmg"
   name "SkillBinder Beta"
